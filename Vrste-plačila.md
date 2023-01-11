@@ -1,0 +1,1 @@
+Na globalnem trgu sta najpogostejši obliki plačevanja uporaba kreditne kartice ali preko ponudnikov za lažje in varnejše plačevenja, med katerimi prevladuje PayPal. V manj spletno dovzetnih trgih po navadi prevladuje tudi plačilo po prevzetju ali po predračunu.
